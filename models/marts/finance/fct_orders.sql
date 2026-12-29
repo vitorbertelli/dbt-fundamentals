@@ -4,7 +4,7 @@ with orders as (
         order_id,
         customer_id
 
-    from {{ ref('stg_jaffe_shop__orders') }}
+    from {{ ref('stg_jaffle_shop__orders') }}
 
 ),
 
